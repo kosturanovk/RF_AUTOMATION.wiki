@@ -14,7 +14,7 @@
 * test case 1 credentials set (5 invalid) available in param\credentials.yaml
 * parallel launch command (windows cmd):
 C:\Users\kostu\eclipse-workspace\MusalaCheck\test>pabot --testlevelsplit suite.robot
-* -Print on console requested in Test Case 3, due to pabot way of process handling is not shown in the pabot launch (previous point), instead for each test an indexed folder is created that contains the robot_stdout.outfile from the RF execution
+* Print on console requested in Test Case 3, due to pabot way of process handling is not shown in the pabot launch (previous point), instead for each test an indexed folder is created that contains the robot_stdout.outfile from the RF execution
 
 
 
